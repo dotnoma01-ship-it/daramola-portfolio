@@ -1082,6 +1082,11 @@
             width: fit-content;
         }
 
+        .project-actions { display:flex; flex-wrap:wrap; align-items:center; gap:18px; margin-top:auto; padding-top:24px; }
+        .project-actions .project-link { margin-top:0; padding-top:0; }
+        .project-link.secondary { color:#bdc9c0; }
+        .project-link.secondary:hover { color:var(--green-light); }
+
         .project-link:hover {
             color: white;
         }
@@ -1945,10 +1950,15 @@
                     <span class="marquee-item">HTML5</span>
                     <span class="marquee-item">CSS3</span>
                     <span class="marquee-item">JavaScript</span>
+                    <span class="marquee-item">TypeScript</span>
                     <span class="marquee-item">React</span>
+                    <span class="marquee-item">Vite</span>
+                    <span class="marquee-item">Tailwind CSS</span>
                     <span class="marquee-item">Node.js</span>
                     <span class="marquee-item">Express.js</span>
                     <span class="marquee-item">MongoDB</span>
+                    <span class="marquee-item">Mongoose</span>
+                    <span class="marquee-item">Socket.IO</span>
                     <span class="marquee-item">REST APIs</span>
                     <span class="marquee-item">Git & GitHub</span>
                 </div>
@@ -1957,10 +1967,15 @@
                     <span class="marquee-item">HTML5</span>
                     <span class="marquee-item">CSS3</span>
                     <span class="marquee-item">JavaScript</span>
+                    <span class="marquee-item">TypeScript</span>
                     <span class="marquee-item">React</span>
+                    <span class="marquee-item">Vite</span>
+                    <span class="marquee-item">Tailwind CSS</span>
                     <span class="marquee-item">Node.js</span>
                     <span class="marquee-item">Express.js</span>
                     <span class="marquee-item">MongoDB</span>
+                    <span class="marquee-item">Mongoose</span>
+                    <span class="marquee-item">Socket.IO</span>
                     <span class="marquee-item">REST APIs</span>
                     <span class="marquee-item">Git & GitHub</span>
                 </div>
@@ -2138,7 +2153,10 @@
                         <h3>Deployment</h3>
                         <p>Publishing web projects online.</p>
                     </article>
-
+                    <article class="stack-card reveal"><div class="stack-symbol">TS</div><h3>TypeScript</h3><p>Typed JavaScript for maintainable applications.</p></article>
+                    <article class="stack-card reveal reveal-delay-1"><div class="stack-symbol">TW</div><h3>Tailwind CSS</h3><p>Utility-first styling and responsive interfaces.</p></article>
+                    <article class="stack-card reveal reveal-delay-2"><div class="stack-symbol">VT</div><h3>Vite</h3><p>Modern frontend tooling and build workflows.</p></article>
+                    <article class="stack-card reveal reveal-delay-3"><div class="stack-symbol">IO</div><h3>Socket.IO</h3><p>Real-time communication for web applications.</p></article>
                 </div>
             </div>
         </section>
@@ -2181,235 +2199,177 @@
                 <div class="projects-grid">
 
                     <article class="project-card reveal">
-
                         <div class="project-top">
                             <span class="project-number">PROJECT / 01</span>
                             <div class="project-icon" aria-hidden="true">✚</div>
                         </div>
-
                         <h3>Student Health Appointment System</h3>
-
-                        <p>
-                            A web-based appointment system designed to help
-                            students interact with a health centre and
-                            manage appointment-related activities.
-                        </p>
-
-                        <div class="project-tags">
-                            <span>HTML</span>
-                            <span>CSS</span>
-                            <span>JavaScript</span>
-                            <span>Backend API</span>
-                        </div>
-
-                        <a
-                            href="https://unileshastudenthealthcenter.netlify.app/"
-                            target="_blank"
-                            rel="noopener noreferrer"
-                            class="project-link"
-                        >
-                        View project<span aria-hidden="true">↗</span>
-                        </a>
-
-                    </article>
-
-                    <article class="project-card reveal reveal-delay-1">
-
-                        <div class="project-top">
-                            <span class="project-number">PROJECT / 02</span>
-                            <div class="project-icon" aria-hidden="true">◈</div>
-                        </div>
-
-                        <h3>Kampusly</h3>
-
-                        <p>
-                            A campus-focused digital platform concept
-                            designed to help students discover services,
-                            connect with one another, and exchange used
-                            products within their community.
-                            Yet to be launched.
-                        </p>
-
+                        <p>A deployed student health appointment platform with appointment workflows and a connected backend service.</p>
                         <div class="project-tags">
                             <span>React</span>
                             <span>JavaScript</span>
-                            <span>CSS</span>
-                            <span>MERN Planning</span>
+                            <span>Node.js</span>
+                            <span>MongoDB</span>
+                            <span>REST API</span>
                         </div>
-
-                        <a
-                            href="https://github.com/dotnoma01-ship-it"
-                            target="_blank"
-                            rel="noopener noreferrer"
-                            class="project-link"
-                        >
-                            View Project <span aria-hidden="true">↗</span>
-                        </a>
-
+                        <div class="project-actions">
+                            <a href="https://unileshastudenthealthcenter.netlify.app/" target="_blank" rel="noopener noreferrer" class="project-link">Live website <span aria-hidden="true">↗</span></a>
+                            <a href="https://github.com/dotnoma01-ship-it/student-health-appointment-system" target="_blank" rel="noopener noreferrer" class="project-link secondary">GitHub <span aria-hidden="true">↗</span></a>
+                        </div>
                     </article>
 
                     <article class="project-card reveal">
+                        <div class="project-top">
+                            <span class="project-number">IN DEVELOPMENT</span>
+                            <div class="project-icon" aria-hidden="true">◈</div>
+                        </div>
+                        <h3>Kampusly</h3>
+                        <p>A student-focused platform for campus services, student-to-student exchanges, vendor listings, messaging, notifications, and wallet workflows. Currently in development.</p>
+                        <div class="project-tags">
+                            <span>React</span>
+                            <span>Vite</span>
+                            <span>Node.js</span>
+                            <span>Express.js</span>
+                            <span>MongoDB</span>
+                        </div>
+                        <div class="project-actions">
+                            <a href="https://github.com/dotnoma01-ship-it/Kampusly" target="_blank" rel="noopener noreferrer" class="project-link secondary">GitHub <span aria-hidden="true">↗</span></a>
+                        </div>
+                    </article>
 
+                    <article class="project-card reveal">
                         <div class="project-top">
                             <span class="project-number">PROJECT / 03</span>
                             <div class="project-icon" aria-hidden="true">⌂</div>
                         </div>
-
                         <h3>CAC Lifegate Centre</h3>
-
-                        <p>
-                            A church website with public-facing content
-                            and an administration interface for managing
-                            events, sermons, gallery content, and other
-                            church information.
-                        </p>
-
+                        <p>A church web application with public-facing pages and administration features for managing church information and activities.</p>
                         <div class="project-tags">
                             <span>React</span>
+                            <span>JavaScript</span>
                             <span>Node.js</span>
                             <span>Express.js</span>
                             <span>MongoDB</span>
                         </div>
-
-                        <a
-                            href="https://caclifegatecentre.com/"
-                            target="_blank"
-                            rel="noopener noreferrer"
-                            class="project-link"
-                        >
-                            View project <span aria-hidden="true">↗</span>
-                        </a>
-                        
-                         </article>
-
-
-                        <article class="project-card reveal reveal-delay-1">
-<div class="project-top">
-                            <span class="project-number">PROJECT / 04</span>
-                            <div class="project-icon" aria-hidden="true">#</div>
+                        <div class="project-actions">
+                            <a href="https://caclifegatecentre.com/" target="_blank" rel="noopener noreferrer" class="project-link">Live website <span aria-hidden="true">↗</span></a>
+                            <a href="https://github.com/dotnoma01-ship-it/CAC-LIFEGATE-CENTRE" target="_blank" rel="noopener noreferrer" class="project-link secondary">GitHub <span aria-hidden="true">↗</span></a>
                         </div>
-
-                            <h3>Living Bible Gospel Church </h3>
-
-                        <p>
-                            A church website with public-facing content
-                            and an administration interface for managing
-                            events, sermons, gallery content, and other
-                            church information.
-                        </p>
-
-                        <div class="project-tags">
-                            <span>React</span>
-                            <span>Node.js</span>
-                            <span>Express.js</span>
-                            <span>MongoDB</span>
-                        </div>
-
-                        <a
-                            href="https://living-bible-gospel-church.vercel.app/"
-                            target="_blank"
-                            rel="noopener noreferrer"
-                            class="project-link"
-                        >
-                            View project <span aria-hidden="true">↗</span>
-                        </a>
-
                     </article>
 
-                    <article class="project-card reveal reveal-delay-1">
+                    <article class="project-card reveal">
+                        <div class="project-top">
+                            <span class="project-number">PROJECT / 04</span>
+                            <div class="project-icon" aria-hidden="true">✝</div>
+                        </div>
+                        <h3>Living Bible Gospel Church</h3>
+                        <p>A church website presenting the church, programmes, contact information, and giving details.</p>
+                        <div class="project-tags">
+                            <span>React</span>
+                            <span>JavaScript</span>
+                            <span>CSS</span>
+                            <span>Responsive UI</span>
+                        </div>
+                        <div class="project-actions">
+                            <a href="https://living-bible-gospel-church.vercel.app/" target="_blank" rel="noopener noreferrer" class="project-link">Live website <span aria-hidden="true">↗</span></a>
+                            <a href="https://github.com/dotnoma01-ship-it/Livingbiblegospelchurch" target="_blank" rel="noopener noreferrer" class="project-link secondary">GitHub <span aria-hidden="true">↗</span></a>
+                        </div>
+                    </article>
 
+                    <article class="project-card reveal">
                         <div class="project-top">
                             <span class="project-number">PROJECT / 05</span>
+                            <div class="project-icon" aria-hidden="true">#</div>
+                        </div>
+                        <h3>CampusLaugh</h3>
+                        <p>A student-focused social networking application with posts, media sharing, profiles, messaging, and real-time features.</p>
+                        <div class="project-tags">
+                            <span>React</span>
+                            <span>TypeScript</span>
+                            <span>Node.js</span>
+                            <span>Express.js</span>
+                            <span>MongoDB</span>
+                            <span>Socket.IO</span>
+                        </div>
+                        <div class="project-actions">
+                            <a href="https://github.com/dotnoma01-ship-it" target="_blank" rel="noopener noreferrer" class="project-link secondary">GitHub <span aria-hidden="true">↗</span></a>
+                        </div>
+                    </article>
+
+                    <article class="project-card reveal">
+                        <div class="project-top">
+                            <span class="project-number">PROJECT / 06</span>
+                            <div class="project-icon" aria-hidden="true">▣</div>
+                        </div>
+                        <h3>Cortex — E-commerce Storefront</h3>
+                        <p>A branded e-commerce storefront project with a customized shopping experience and storefront development.</p>
+                        <div class="project-tags">
+                            <span>React</span>
+                            <span>TypeScript</span>
+                            <span>Vite</span>
+                            <span>Tailwind CSS</span>
+                        </div>
+                        <div class="project-actions">
+                            <a href="https://cortexonline.store/" target="_blank" rel="noopener noreferrer" class="project-link">Live website <span aria-hidden="true">↗</span></a>
+                            <a href="https://github.com/dotnoma01-ship-it" target="_blank" rel="noopener noreferrer" class="project-link secondary">GitHub <span aria-hidden="true">↗</span></a>
+                        </div>
+                    </article>
+
+                    <article class="project-card reveal">
+                        <div class="project-top">
+                            <span class="project-number">PROJECT / 07</span>
                             <div class="project-icon" aria-hidden="true">✳</div>
                         </div>
-
                         <h3>Orientelle Crafts</h3>
-
-                        <p>
-                        A business portfolio showcasing products and 
-                        services rendered by the business
-                        </p>
-
+                        <p>A business website showcasing craft products and services, with a responsive presentation for the brand.</p>
                         <div class="project-tags">
                             <span>HTML5</span>
                             <span>CSS3</span>
                             <span>JavaScript</span>
                             <span>Responsive UI</span>
                         </div>
+                        <div class="project-actions">
+                            <a href="https://orientelle-crafts.vercel.app/" target="_blank" rel="noopener noreferrer" class="project-link">Live website <span aria-hidden="true">↗</span></a>
+                            <a href="https://github.com/dotnoma01-ship-it" target="_blank" rel="noopener noreferrer" class="project-link secondary">GitHub <span aria-hidden="true">↗</span></a>
+                        </div>
+                    </article>
 
-                        <a
-                            href="https://orientelle-crafts.vercel.app/"
-                            target="_blank"
-                            rel="noopener noreferrer"
-                            class="project-link"
-                        >
-                            View project <span aria-hidden="true">↗</span>
-                        </a>
-                        </article>
-
-                       
-
-                          <article class="project-card reveal reveal-delay-1">
-                             <div class="project-top">
-                            <span class="project-number">PROJECT / 06</span>
+                    <article class="project-card reveal">
+                        <div class="project-top">
+                            <span class="project-number">PROJECT / 08</span>
                             <div class="project-icon" aria-hidden="true">⌂</div>
                         </div>
                         <h3>Theos Pathos Treats</h3>
-
-                        <p>
-                        A business portfolio showcasing products and 
-                        services rendered by the business
-                        </p>
-
+                        <p>A business website presenting baked goods, products, and services for the business.</p>
                         <div class="project-tags">
                             <span>HTML5</span>
                             <span>CSS3</span>
                             <span>JavaScript</span>
                             <span>Responsive UI</span>
                         </div>
-
-                        <a
-                            href="https://theos-pathos.vercel.app/"
-                            target="_blank"
-                            rel="noopener noreferrer"
-                            class="project-link"
-                        >
-                            View project <span aria-hidden="true">↗</span>
-                        </a>
-
+                        <div class="project-actions">
+                            <a href="https://theos-pathos.vercel.app/" target="_blank" rel="noopener noreferrer" class="project-link">Live website <span aria-hidden="true">↗</span></a>
+                            <a href="https://github.com/dotnoma01-ship-it" target="_blank" rel="noopener noreferrer" class="project-link secondary">GitHub <span aria-hidden="true">↗</span></a>
+                        </div>
                     </article>
 
-                   
-
-                      <article class="project-card reveal reveal-delay-1">
-
-                         <div class="project-top">
-                            <span class="project-number">PROJECT / 07</span>
-                            <div class="project-icon" aria-hidden="true">+</div>
+                    <article class="project-card reveal">
+                        <div class="project-top">
+                            <span class="project-number">PROJECT / 09</span>
+                            <div class="project-icon" aria-hidden="true">＋</div>
                         </div>
-                        <h3>Phemmytech Gadgets</h3>
-
-                        <p>
-                        A business portfolio showcasing products and 
-                        services rendered by the business
-                        </p>
-
+                        <h3>PhemmyTech Gadgets</h3>
+                        <p>A gadget business website designed to showcase products and communicate business information.</p>
                         <div class="project-tags">
                             <span>HTML5</span>
                             <span>CSS3</span>
                             <span>JavaScript</span>
                             <span>Responsive UI</span>
                         </div>
-
-                        <a
-                            href="https://phemmytech.vercel.app/"
-                            target="_blank"
-                            rel="noopener noreferrer"
-                            class="project-link"
-                        >
-                            View project <span aria-hidden="true">↗</span>
-                        </a>
-
+                        <div class="project-actions">
+                            <a href="https://phemmytech.vercel.app/" target="_blank" rel="noopener noreferrer" class="project-link">Live website <span aria-hidden="true">↗</span></a>
+                            <a href="https://github.com/dotnoma01-ship-it" target="_blank" rel="noopener noreferrer" class="project-link secondary">GitHub <span aria-hidden="true">↗</span></a>
+                        </div>
                     </article>
 
                 </div>
@@ -2463,9 +2423,9 @@
                         <h3>Creating User Experiences</h3>
 
                         <p>
-                            Working with HTML, CSS, JavaScript, and React
-                            to create responsive interfaces and interactive
-                            experiences.
+                            Working with HTML, CSS, JavaScript, TypeScript, React,
+                            and Tailwind CSS to create responsive interfaces
+                            and interactive experiences.
                         </p>
 
                     </article>
@@ -2477,9 +2437,9 @@
                         <h3>Connecting the Systems</h3>
 
                         <p>
-                            Developing server-side functionality, building
-                            REST APIs, and working with Node.js, Express.js,
-                            MongoDB, and Mongoose.
+                            Developing server-side functionality, building REST APIs,
+                            and working with Node.js, Express.js, MongoDB,
+                            Mongoose, and real-time communication tools.
                         </p>
 
                     </article>
@@ -2538,7 +2498,7 @@
                         <ul class="service-list">
                             <li>Responsive website development</li>
                             <li>Interactive user interfaces</li>
-                            <li>React applications</li>
+                            <li>React and TypeScript applications</li>
                             <li>UI improvements and fixes</li>
                         </ul>
 
@@ -2557,7 +2517,7 @@
                         </p>
 
                         <ul class="service-list">
-                            <li>Node.js and Express.js</li>
+                            <li>Node.js, Express.js, and TypeScript</li>
                             <li>REST API development</li>
                             <li>MongoDB integration</li>
                             <li>Backend troubleshooting</li>
